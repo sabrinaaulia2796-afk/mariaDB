@@ -1,9 +1,9 @@
 | Properti | Nilai |
 | :--- | :--- |
-| date | 2026-12-24T09:00:00+07:00 |
+| date | 2026-12-27 |
 | title | repair table mariaDB |
 | group | 3C |
-| sorts | 1 |
+| sorts | 2 |
 | terms | Database management system |
 | owner | Sabrina Aulia Hafazah |
 | description | Penjelasan memperbaiki table rusak |
